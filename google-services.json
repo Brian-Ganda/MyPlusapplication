@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "674383684496",
+    "project_id": "mywaridiapp",
+    "storage_bucket": "mywaridiapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674383684496:android:b80abfe0750ba9a622c915",
+        "android_client_info": {
+          "package_name": "com.Mywaridiapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcGCEP4RZFAcDPbxAEzPDvHNzPJaMV5-c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674383684496:android:d30d1e4823f2abf022c915",
+        "android_client_info": {
+          "package_name": "com.brians.myplus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcGCEP4RZFAcDPbxAEzPDvHNzPJaMV5-c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
